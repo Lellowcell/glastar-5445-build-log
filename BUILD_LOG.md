@@ -591,63 +591,75 @@ Aviation snips, hand files, hacksaw, pneumatic drill (with 1/16", #40 bits), 90�
 
 ---
 
-### 2026-09-24 — Horizontal Stabilizer: center main rib modification complete — Step 6 done ✓
+### 2026-09-24 — Horizontal Stabilizer: center main rib modification complete / disassembly / all parts deburred
 
-**Section:** Horizontal Stabilizer — Center Main Ribs (Step 6, Section IV)  
+**Section:** Horizontal Stabilizer — Center Main Ribs (Step 6 complete) → Disassembly & Deburring  
 **Time Spent:** 10:30–18:30 (8 hours)  
 **Builder:** Peter  
 
 **Work Performed:**
 
-Continued and completed the center main rib modification begun the previous day. Rib A, which was approximately 50% complete at end of the 23 Sept session, was finished. Both Rib A and Rib B now have their replacement forward flanges drilled, clecoed, and verified in position — Step 6 of Section IV is complete.
+**Center Main Rib Modification — Complete**  
+Completed the Step 6 center main rib modification on both Rib A and Rib B of the Horizontal Stabilizer. Rib B had been brought close to finished at the end of the previous session (2026-09-23); Rib A was approximately 50% complete. Both modifications are now fully done. This closes out Step 6 of Section IV — a significant milestone, as the center main rib modification is one of the more involved fabrication steps in the Horizontal Stabilizer build.
 
-Following completion of the flange modifications, the full spar-and-rib assembly was disassembled. All parts were deburred — removing any raised edges or burrs from cut, drilled, or worked surfaces — in preparation for the next stage of the build.
+For full documentation of the Step 6 procedure, see the session entry dated 2026-09-23.
 
-**Milestone:** Step 6, Section IV — Center Main Rib Modification — **complete**. All HS parts are now fully prepared and deburred. The build is ready to proceed to skin fitting.
+**Disassembly**  
+With the rib modifications complete, the Horizontal Stabilizer skeleton was fully disassembled — spars and ribs separated. Disassembly is the necessary step before final edge preparation and deburring of all drilled and modified surfaces prior to priming and re-assembly.
+
+**Deburring — All Parts**  
+All Horizontal Stabilizer parts deburred following disassembly. This includes all edges, holes, and surfaces affected by the center rib modification work. All parts are now clean, deburred, and ready for the next phase.
+
+**Up Next: Fitting the Skins**  
+With all parts fully prepared and deburred, the build moves to the next major step: fitting the Horizontal Stabilizer skins. This is a significant milestone — the skeleton has been built up and prepared entirely; it is ready to be closed.
 
 **Assistance Received:** None — all work performed by builder.
 
 **Video Log:** `Video Logs/2026/24 Sept/24th Sept 2026.mp4`
 
----
-
-### 2026-09-25 — Horizontal Stabilizer: skeleton re-assembled; aft spar straightness method established
-
-**Section:** Horizontal Stabilizer — Skin Fitting (Section IV)  
-**Time Spent:** 13:00–18:00 (5 hours)  
-**Builder:** Peter  
-
-**Work Performed:**
-
-**Re-assembly of skeleton**  
-Following the completion of all deburring work, the HS spars and ribs were clecoed back together — the skeleton is now re-assembled and ready for skin fitting.
-
-**Aft spar straightness problem — and solution**  
-A key challenge when fitting the skins is keeping the aft spar straight. Sheet metal work applies lateral loads as skins are drilled and clecoed; if the spar is allowed to bow, the finished stabilizer will not be true.
-
-To address this, a 2700 mm aluminium box-section straight edge (approximately 20 mm × 70 mm cross-section) was clamped to the aft side of the aft spar along its full length. A box section of these proportions is extremely stiff — far stiffer than the aluminium spar extrusion — and acts as a rigid external spine.
-
-With the straight edge clamped in place, a surveyor's theodolite was used to check the spar for straightness. The spar measured within **0.5 mm over its full length** — well within any acceptable tolerance for this type of structure.
-
-**Result:** A reliable, repeatable method for maintaining aft spar straightness during skin fitting has been established. The straight edge will be retained in position throughout the skin drilling and clecoing process.
-
-**Assistance Received:** None — all work performed by builder.
-
-**Video Log:** `Video Logs/2026/27 Sept/27th Sept 2026.mp4`
-
 **Photos:**
 
-![HS skeleton re-assembled on the bench](assets/photos/2026-09-25/assembly-reclecoed-overview.jpg)  
-*HS spars and ribs re-assembled and clecoed on the bench — skeleton re-joined after completion of all deburring and the Step 6 centre rib modification. All ribs visible in their correct spanwise positions. The skeleton is ready for skin fitting.*
+![Workbench overview — assembly laid out](assets/photos/2026-09-24/hs-ribs-ab-workspace-overview.jpg)  
+*Full bench overview showing the Horizontal Stabilizer assembly laid out. The long spar with lightening holes runs the full bench width alongside the centre main ribs and associated tooling — WD-40, hardware bins, and drill visible in the foreground.*
 
-![Aluminium straight edge clamped to aft spar — wide view](assets/photos/2026-09-25/straightedge-clamped-wide.jpg)  
-*The 2700 mm aluminium box-section straight edge clamped to the aft side of the aft spar. The box section spans the full spar length, providing a rigid reference spine. Orange bar clamps hold it firmly in position. All HS ribs remain clecoed, with their lightening holes clearly visible.*
+![Active modification work in progress](assets/photos/2026-09-24/hs-ribs-ab-active-modification.jpg)  
+*Builder working on the centre main rib modification with hand tools. Files, straightedge, and hardware laid out on the bench. The focus here is finishing the flange replacement work on one of the centre ribs.*
 
-![Straight edge clamping in progress — detail](assets/photos/2026-09-25/straightedge-clamping-detail.jpg)  
-*Builder positioning the aluminium box-section straight edge against the aft spar. The blue clecoes holding the spar-and-rib assembly are visible along the spar flange. This setup — once checked with the theodolite — confirmed the spar is straight to within 0.5 mm over its full 2700 mm length.*
+![Deburring modified parts](assets/photos/2026-09-24/hs-ribs-ab-deburring-parts.jpg)  
+*Builder handling and finishing a rib bracket — deburring modified surfaces and edges following disassembly. Close detail on the part in hand with the spar visible in the foreground.*
 
-![Spar alignment check — measuring and verifying](assets/photos/2026-09-25/spar-alignment-checking.jpg)  
-*Measurement and verification activity at the bench. Tape measure on the bench alongside the clamped assembly. The theodolite check confirmed the straight edge method is working — the spar held to within 0.5 mm tolerance across its full length, giving confidence to proceed with skin fitting.*
+![Completed rib parts in a row](assets/photos/2026-09-24/hs-ribs-ab-completed-parts-row.jpg)  
+*A row of Horizontal Stabilizer rib brackets laid out on the bench after deburring — a satisfying end-of-session progress shot showing the parts fully prepared and ready for skin fitting.*
+
+---
+
+### 2026-10-14 — Horizontal Stabilizer: skin fitting stalled — Service Bulletin SB30
+
+**Section:** Horizontal Stabilizer — Skin Fitting (Stalled)  
+**Time Spent:** Multiple sessions over approximately one week  
+**Builder:** Peter  
+
+**Situation:**
+
+**Skin Fitting — Issue Identified**  
+Following completion of skeleton assembly and all preparatory work, build work moved to fitting the Horizontal Stabilizer skins. During this process it became apparent that the right HS skin did not fit correctly. Approximately one week was spent investigating the problem — including posting on build forums and consulting other builders — without a clear resolution.
+
+**Service Bulletin SB30 — Root Cause**  
+A targeted web search eventually turned up Service Bulletin SB30 (Stoddard-Hamilton / Glasair). The bulletin documents a small production run of incorrectly manufactured right Horizontal Stabilizer skins — specifically, a batch of 25 skins that passed quality inspection and were shipped to builders with the bend in the wrong location. Kit #5445 was confirmed to be one of the 25 affected kits.
+
+The drill holes in the affected skin are correct. The fault is the position of the bend only.
+
+**Remediation Plan**  
+- The maintenance shop at Bankstown Airport has been engaged to source replacement material in the correct skin thickness and to apply the correct bend profile.
+- The original (incorrect) skin will be used to mark and transfer all drill hole positions to the replacement before bending — the hole layout is accurate and reusable.
+- Once the correctly-bent replacement skin is in hand, skin fitting work can resume.
+
+**Current Status: STALLED — awaiting parts**  
+The Bankstown maintenance shop does not currently have the correct skin thickness in stock. Build work on the Horizontal Stabilizer is paused pending delivery of the replacement material. The skeleton and all other HS parts are fully prepared and waiting.
+
+**Assistance Received:** None — investigation, diagnosis, and remediation plan developed by builder. Replacement skin material to be sourced and bent by the Bankstown Airport maintenance shop (outside fabrication; all drilling and assembly to be performed by builder).
+
+**Photos:** —
 
 ---
 
