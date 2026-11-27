@@ -633,6 +633,48 @@ With all parts fully prepared and deburred, the build moves to the next major st
 
 ---
 
+### 2026-09-26 — Bench re-levelled / Rear spar straightened with 2.7m boxed aluminium straight edge / Theodolite verification
+
+**Section:** Workshop Setup / Horizontal Stabilizer — Rear Spar  
+**Time Spent:** —  
+**Builder:** Peter  
+
+**Work Performed:**
+
+**Bench Re-levelling**  
+Re-verified and re-levelled the workshop bench run prior to commencing spar work. The bench was confirmed level across its full span, consistent with the initial levelling session of 2026-09-09.
+
+**Rear Spar — Straightened and Secured with 2.7m Boxed Straight Edge**  
+Attached a 2.7 m boxed aluminium straight edge to the Horizontal Stabilizer rear spar using very thin tape. The straight edge was held flush against the spar along its full length to correct any bow or deviation and hold it in a true, straight condition. The tape was chosen specifically for its minimal thickness — enough to grip without distorting the spar or introducing any step beneath the straight edge.
+
+**Theodolite Verification — Spar Straightness Confirmed**  
+With the straight edge taped in place, a theodolite was set up and sighted down the full length of the rear spar to verify it was running true. The theodolite provides the kind of precise optical reference needed to confirm the spar is not bowed or twisted in a way that would be impossible to detect by eye alone. Straightness confirmed before proceeding.
+
+This step ensures the rear spar enters the skin-fitting and match-drilling phase in a confirmed straight condition, preventing any bow or twist from being locked into the finished structure when the skins are drilled and riveted on.
+
+**Assistance Received:** None — all work performed by builder.
+
+**Video Log:** `Video Logs/2026/Sept 26/26th Sept 2026.mp4`
+
+**Photos:**
+
+![Theodolite set up to sight down the rear spar](assets/photos/2026-09-26/theodolite-sighting.jpg)  
+*Theodolite on its tripod set up to sight along the full length of the rear spar to verify straightness. The 2.7 m boxed aluminium straight edge is taped to the spar; the theodolite confirms the spar is running true before match drilling begins.*
+
+![Tape work on the rear spar](assets/photos/2026-09-26/rear-spar-tape-work.jpg)  
+*Attaching the thin tape that holds the 2.7 m boxed aluminium straight edge against the rear spar. Tools and spar assembly on the bench.*
+
+![Straight edge running along the rear spar — inspection](assets/photos/2026-09-26/rear-spar-straightedge-inspection.jpg)  
+*Builder inspecting the alignment. The long aluminium straight edge is visible running along the near edge of the rear spar, held in position by the thin tape. Orange clamp and reference markings visible.*
+
+![Overview — straight edge secured to rear spar](assets/photos/2026-09-26/rear-spar-straightedge-overview.jpg)  
+*Full bench view showing the rear spar with the 2.7 m aluminium straight edge secured along its length. The spar and rib assembly runs the full bench span.*
+
+![End of session — both builders at the bench](assets/photos/2026-09-26/session-two-builders.jpg)  
+*Two builders at the far end of the bench at the close of the session. The completed spar-and-straight-edge setup runs the length of the bench.*
+
+---
+
 ### 2026-10-14 — Horizontal Stabilizer: skin fitting stalled — Service Bulletin SB30
 
 **Section:** Horizontal Stabilizer — Skin Fitting (Stalled)  
@@ -682,6 +724,62 @@ The overhauled squeezer was test-fired on approximately 6 × AN470AD4 rivets. Al
 **Assistance Received:** None — all work performed by builder.
 
 **Photos:** —
+
+---
+
+### 2026-11-25 — Replacement right HS skin: chord verification / old skin cut / match drilling / trailing edge trim
+
+**Section:** Horizontal Stabilizer — Replacement Right Skin (Service Bulletin SB30)  
+**Time Spent:** —  
+**Builder:** Peter  
+
+**Background**  
+The original right Horizontal Stabilizer skin was identified as an SB30-affected unit — one of a small batch shipped with the leading-edge bend in the wrong location (see session 2026-10-14). The Bankstown Airport maintenance shop supplied a replacement sheet of correct material. This session transferred the drill hole pattern from the original skin to the new one and trimmed it to the correct chord length.
+
+**Material — New Skin**  
+0.020" 2024-T3 clad aluminium, Kaiser Aluminum, Lot 388513B4, conforming to AMS 4462 / AMS-QQ-A-250/5. Material and certification markings photographed for build records.
+
+**Step 1 — Chord Length Verification**  
+Measured and checked the chord length of the new skin using the left Horizontal Stabilizer skin as the reference template. The left skin chord measurement was confirmed to match — giving confidence that the new right skin, once drilled and trimmed, will produce a symmetrical stabilizer.
+
+**Step 2 — Old Skin Cut in Half**  
+Cut the original (SB30-affected) right HS skin in half along the leading-edge bend. This separated the top and bottom panels, allowing the bottom half to be used as a drilling template without the incorrectly-positioned bend interfering with alignment on the new flat sheet.
+
+**Step 3 — Spar Rivet Positions Marked**  
+Used the left HS skin to mark the correct spar rivet hole positions along the spar. This provided an independent reference line to verify template alignment before any drilling was committed to the new skin.
+
+**Step 4 — Template Aligned, Checked Square, Clamped**  
+Laid the bottom half of the old skin onto the new skin. Aligned the trailing edge of the old skin with the trailing edge reference line on the new skin. Checked for square and clamped the template firmly in position across the full span.
+
+**Step 5 — Match Drilling, Working from Centre Out**  
+Starting from the centre of the old skin and working outward in both directions, match drilled the new skin through the factory rivet holes in the old skin. A Cleco was placed in each hole immediately after drilling to maintain registration and prevent any shift in the template. Working from the centre out is standard practice — it prevents cumulative error from building up toward either end.
+
+**Step 6 — Trailing Edge Trimmed to Chord**  
+With all holes drilled and Clecoed, trimmed the trailing edge of the new bottom skin to the correct chord length. The "108 mm to TE" reference dimension marked on the protective film during layout was used to confirm the trim line before cutting.
+
+**Step 7 — Template and Clecos Removed**  
+Removed all Clecos and lifted the old skin template off. The new skin now carries the full rivet hole pattern, correctly located, with the trailing edge trimmed to chord. Ready for deburring and edge preparation before assembly.
+
+**Assistance Received:** None — all work performed by builder.
+
+**Video Log:** `Video Logs/2026/Nov 25/25th Nov 2026.mp4`
+
+**Photos:**
+
+![New skin material — mill certification markings](assets/photos/2026-11-25/new-skin-material-spec.jpg)  
+*Mill stamp on the replacement skin: 0.020" 2024-T3 clad aluminium, Kaiser Aluminum Lot 388513B4, AMS 4462 / AMS-QQ-A-250/5. Photographed for build records and material traceability.*
+
+![Overhead view — new skin fully Clecoed after match drilling](assets/photos/2026-11-25/match-drilling-clecoed-overview.jpg)  
+*Overhead view of the new skin with the old skin template Clecoed in place following match drilling. The "108 mm to TE" trailing edge reference dimension is marked on the blue protective film. Rows of silver Clecos hold registration across the full span.*
+
+![Active match drilling — working from centre out](assets/photos/2026-11-25/match-drilling-active.jpg)  
+*Builder at the bench during the match drilling operation, installing Clecos after each hole. The shop vacuum is positioned to collect swarf. Orange spring clamps hold the template at the edges.*
+
+![Trailing edge trimming](assets/photos/2026-11-25/trailing-edge-trimming.jpg)  
+*Trimming the trailing edge of the new skin to the correct chord length. The Kaiser Aluminum mill markings are visible on the exposed bare metal, confirming this is the new replacement material.*
+
+![Session complete — skin drilled, trimmed, and secured](assets/photos/2026-11-25/session-complete.jpg)  
+*End of session. Template and Clecos removed. The new skin — fully drilled and trailing edge trimmed — is strapped to the bench. Ready for deburring and edge preparation.*
 
 ---
 
