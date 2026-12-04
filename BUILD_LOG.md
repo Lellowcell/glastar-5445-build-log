@@ -783,4 +783,42 @@ Removed all Clecos and lifted the old skin template off. The new skin now carrie
 
 ---
 
+---
+
+### 2026-12-04 — Replacement right HS skin: top side match drilled and trailing edge trimmed
+
+**Section:** Horizontal Stabilizer — Replacement Right Skin (Service Bulletin SB30)  
+**Time Spent:** ~4 hours (17:00 – 21:00)  
+**Builder:** Peter  
+
+**Overview**  
+Following the bottom-side match drilling and trimming completed on 2026-11-25, today's session completed the same operation on the top side of the new right HS skin. The original (SB30-affected) right skin — previously cut in half — provided the template for the top panel.
+
+**Step 1 — Template Positioned and Clamped**  
+The tip half of the original right HS skin was placed on top of the new skin, aligned at the tip (outboard) end. The assembly was clamped firmly across the span to hold registration during drilling.
+
+**Step 2 — Match Drilling, Working from Centre Out**  
+Using the factory holes in the old skin as a guide, the new skin was match drilled through the full rivet pattern. A Cleco was placed in each hole immediately after drilling to maintain template registration and prevent any shift — the same technique used for the bottom side. "TOP" was marked on the blue protective film as an orientation reminder.
+
+**Step 3 — Trailing Edge Trimmed to Chord**  
+With all holes drilled and Clecoed, the trailing edge of the new top skin was trimmed to the correct chord length.
+
+**Step 4 — Template Removed**  
+All Clecos and the old skin template were removed. The new skin now carries the full rivet hole pattern on both top and bottom, with both trailing edges trimmed to chord. Ready for deburring and edge preparation.
+
+**Assistance Received:** None — all work performed by builder.
+
+**Photos:** `Video Logs/2026/Dec 04/`
+
+![Top skin — full view after match drilling, Clecos installed](assets/photos/2026-12-04/top-skin-clecos-overview.jpg)  
+*Overview of the new right HS top skin after match drilling. Blue protective film is intact; silver Clecos hold registration across all rivet rows. The perforated angle extrusion (old skin template) is visible at upper left. Dremel kit rests on the skin ready for any touch-up.*
+
+!["TOP" label and Dremel kit](assets/photos/2026-12-04/top-skin-dremel-top-label.jpg)  
+*Close-up showing the "TOP" orientation marking written on the blue protective film — a simple but useful practice when working on symmetrical panels. The Dremel 8250 cordless rotary tool and dock are visible for deburring and film trimming.*
+
+![Edge view — Cleco rows along the flange](assets/photos/2026-12-04/top-skin-edge-clecos.jpg)  
+*Looking along the edge of the skin showing the tight row of Clecos holding the skin to the template along the flange line. Both Cleco sizes (3/32" and 1/8") visible across the rows.*
+
+---
+
 _Log entries added each build session. Photos selected from daily photo folder and embedded below each entry._
