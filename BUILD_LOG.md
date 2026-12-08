@@ -821,4 +821,44 @@ All Clecos and the old skin template were removed. The new skin now carries the 
 
 ---
 
+---
+
+### 2026-12-08 — Replacement right HS skin: trailing edge trimming technique refined and edges finished
+
+**Section:** Horizontal Stabilizer — Replacement Right Skin (Service Bulletin SB30)  
+**Time Spent:** —  
+**Builder:** Peter  
+
+**Overview**  
+With both top and bottom skin panels fully match drilled and trailing edges rough-trimmed to chord in the previous sessions, today's work focused on refining the method for making the trailing edge cuts accurate and straight, then bringing the edges to a finished condition — correct chord length, deburring, and final surface preparation.
+
+**Step 1 — Trailing Edge Trim Method Development**  
+Several different approaches were trialled to achieve a clean, straight trailing edge cut to the correct chord dimension using aircraft sheet metal snips. The goal was to find the best technique that produced a straight, controlled cut along the full span without distorting the aluminium or leaving a ragged edge. Multiple methods were compared until a satisfactory approach was established.
+
+**Step 2 — Edge Finishing with 400 Grit Wet-and-Dry**  
+Once the trim cut was made to the correct chord length, the trailing edge was worked with 400 grit wet-and-dry sandpaper to smooth the cut line, remove any burrs, and bring the edge to a consistent profile along the full span.
+
+**Step 3 — Final Polish with Scotchbrite Pad**  
+The edge was given a final pass with a Scotchbrite pad, leaving a clean, smooth finish suitable for subsequent assembly and sealing.
+
+**Assistance Received:** None — all work performed by builder.
+
+**Video Log:** `Video Logs/2026/Dec 08/8th Dec 2026.mp4`
+
+**Photos:**
+
+![Workspace overview — HS skin on the bench ready for trailing edge work](assets/photos/2026-12-08/trailing-edge-workspace-overview.jpg)  
+*Establishing shot showing the replacement right HS skin laid out on the bench. The blue chord reference line is visible on the skin. Builder at the bench area in background — setup for the day's trim work.*
+
+![Active trailing edge trimming — aircraft snips in use](assets/photos/2026-12-08/trailing-edge-snip-trimming.jpg)  
+*Builder working along the trailing edge. The red-handled aircraft snips are resting on the skin after a cut; the blue layout line shows the target chord dimension. The curved trailing edge of the HS is prominent.*
+
+![Sanding the trailing edge — 400 grit wet-and-dry finish pass](assets/photos/2026-12-08/trailing-edge-sanding-finish.jpg)  
+*Builder sanding the trimmed trailing edge with a hand block. This step follows the snip cut — smoothing the edge, removing any burrs, and bringing the aluminium to a consistent profile before the final Scotchbrite polish.*
+
+![Finished trailing edge — clean trimmed and polished edge](assets/photos/2026-12-08/trailing-edge-finished-part.jpg)  
+*Builder holding the skin showing the finished trailing edge. The 2024-T3 clad aluminium specification markings are visible on the surface. Edge is clean, correct chord length, and ready for assembly.*
+
+---
+
 _Log entries added each build session. Photos selected from daily photo folder and embedded below each entry._
