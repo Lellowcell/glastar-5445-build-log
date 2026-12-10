@@ -861,4 +861,61 @@ The edge was given a final pass with a Scotchbrite pad, leaving a clean, smooth 
 
 ---
 
+---
+
+### 2026-12-10 — Right HS skin fitted to skeleton, geometry verified, upper surface match drilled
+
+**Section:** Horizontal Stabilizer — Right Skin Fitting & Match Drilling  
+**Time Spent:** Full day session  
+**Builder:** Peter  
+
+**Overview**  
+With the replacement right HS skin fully prepared (both top and bottom match drilled from template, trailing edges trimmed and finished), today's session fitted the skin to the HS skeleton and completed the upper surface match drilling through the spars and ribs. Geometry was verified at each stage using a surveyor's theodolite — well beyond the precision implied by the build manual.
+
+**Step 1 — Skin Fitted to Skeleton**  
+The new right HS skin was positioned over the spar/rib assembly and clamped into place using spring clamps and Cleco side-grip clamps along the aft spar, in accordance with the Section IV build manual procedure (Step 7). The skin was aligned left-to-right at the outboard ends of the spars and fore-and-aft on the aft spar rivet line.
+
+**Step 2 — Spar Straightness Check (Theodolite)**  
+Before any drilling, the aft spar was checked for straightness in the fore-and-aft direction using a surveyor's theodolite. The build manual flags this check as "of paramount importance" as it directly determines the straightness of the elevator hinge line. Result: **within 1 mm over the full 119" span** — an excellent result.
+
+**Step 3 — Twist Check, Upper Surface**  
+With the skin clamped in place, twist was checked using the levelling procedure shown in Figure 9 of the build manual — a digital level placed chordwise at the outboard and inboard ends of the skin in turn, checking that both readings are level relative to each other. The build manual specifies a digital level accurate to ½° as the recommended tool; a carpenter's level is noted as acceptable. The theodolite was used for this check, providing significantly greater precision. Result: **0.1°** — well within tolerance.
+
+**Step 4 — Upper Surface Match Drilled**  
+With the geometry confirmed, the upper skin surface was match drilled to the spar/rib skeleton using the pre-punched skin holes as guides, working inboard to outboard on the forward spar first, then drilling each rib fore-to-aft. A Cleco was placed in each hole immediately after drilling. Bit sizes as specified by the build manual: #40 for all upper surface holes. The aft spar upper flange was drilled one hole per rib location only — the remaining holes will be drilled in Section V when the elevator hinges are installed. The outermost nose rib holes were left undrilled, deferred to Section X (Final Assembly) when the tip fairings are fitted.
+
+**Step 5 — HS Turned Over; Twist Check, Lower Surface**  
+The assembly was turned over and the twist check was repeated on the lower surface. Result: **0.0°** — effectively perfect, and consistent with the upper surface reading. The structure carries no hidden stress from the clamping setup.
+
+**Geometry Summary**
+
+| Check | Result | Manual Standard |
+|---|---|---|
+| Aft spar straightness (fore-aft) | ≤ 1 mm over 119" | Straight per string line / 72" straightedge |
+| Twist — upper surface | 0.1° | ≤ ~0.5° (digital level to ½° recommended) |
+| Twist — lower surface | 0.0° | ≤ ~0.5° |
+
+**Assistance Received:** None — all work performed by builder.
+
+**Video Log:** `Video Logs/2026/Dec 10/10th Dec 2026.mp4`
+
+**Photos:**
+
+![HS skin being positioned over the skeleton](assets/photos/2026-12-10/skin-fitting-start.jpg)  
+*Establishing shot: the new replacement right HS skin being positioned over the spar/rib skeleton. Spring clamps hold the leading edge while the skin is worked into position. The end-on view clearly shows the rib lightening holes and the skin wrapping over the nose.*
+
+![Twist check — spirit level placed chordwise across ribs](assets/photos/2026-12-10/twist-check-level.jpg)  
+*The Figure 9 twist check in progress: a spirit level placed chordwise across the rib caps to compare the outboard and inboard ends. This check confirms the two halves of the skin are level relative to each other — the key criterion for a twist-free stabiliser. Upper surface result: 0.1°.*
+
+![Full assembly overview — skin clamped in position](assets/photos/2026-12-10/assembly-overview.jpg)  
+*Wide shot of the full HS assembly on the bench with the skin clamped along its length. The theodolite setup is visible in the background — used for both the spar straightness check and the twist verification.*
+
+![Skin fully fitted and clamped — ready to drill](assets/photos/2026-12-10/skin-clamped-clecos.jpg)  
+*The right HS skin clamped firmly along the full span with spring clamps and Clecos holding the trailing edge to the aft spar. All geometry checks complete at this stage — the skin is ready for match drilling.*
+
+![Upper surface match drilling complete — Clecos throughout](assets/photos/2026-12-10/match-drilling-complete.jpg)  
+*End-of-session shot: the upper skin surface fully match drilled, with Clecos densely populated along all spar and rib lines. Each hole was drilled and immediately Clecoed to maintain registration. The assembly is now ready to be turned over for lower surface drilling.*
+
+---
+
 _Log entries added each build session. Photos selected from daily photo folder and embedded below each entry._
