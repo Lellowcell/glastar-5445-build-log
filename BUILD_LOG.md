@@ -916,6 +916,24 @@ The assembly was turned over and the twist check was repeated on the lower surfa
 ![Upper surface match drilling complete — Clecos throughout](assets/photos/2026-12-10/match-drilling-complete.jpg)  
 *End-of-session shot: the upper skin surface fully match drilled, with Clecos densely populated along all spar and rib lines. Each hole was drilled and immediately Clecoed to maintain registration. The assembly is now ready to be turned over for lower surface drilling.*
 
+### 2026-12-11 — Replacement right HS skin: bottom side geometry check — front spar straightness
+
+**Section:** Horizontal Stabilizer — Replacement Right Skin (Service Bulletin SB30)  
+**Time Spent:** —  
+**Builder:** Peter  
+
+**Overview**  
+With the HS assembly turned over to its bottom side following top-side match drilling on 2026-12-10, a theodolite check was performed on the front spar bottom flange before proceeding with bottom-side skin fitting and drilling.
+
+**Step 1 — Front Spar Bottom Flange Straightness Check**  
+Using a surveyor's theodolite (Dad's), both ends of the trailing edge of the forward spar bottom flange were set on the theodolite line. The maximum deflection along the full length of the flange was measured at **2 mm**.
+
+This result is consistent with the slight bow expected from the spar bending process. The Glastar manual (Section IV, p.20) notes that the spars may have slight bows and states: *"If the aft spar is kept straight, the forward spar will also be straight."* The aft spar was confirmed straight to within 1 mm on 2026-12-10. At 2 mm, the front spar flange is well within the range of normal manufacturing variation; the skin clamping and fitting process draws any residual bow out.
+
+**Result: ✅ Within acceptable tolerance — proceed with bottom-side skin fitting and match drilling.**
+
+**Assistance Received:** None — all work performed by builder.
+
 ---
 
 _Log entries added each build session. Photos selected from daily photo folder and embedded below each entry._
