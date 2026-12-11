@@ -916,30 +916,49 @@ The assembly was turned over and the twist check was repeated on the lower surfa
 ![Upper surface match drilling complete — Clecos throughout](assets/photos/2026-12-10/match-drilling-complete.jpg)  
 *End-of-session shot: the upper skin surface fully match drilled, with Clecos densely populated along all spar and rib lines. Each hole was drilled and immediately Clecoed to maintain registration. The assembly is now ready to be turned over for lower surface drilling.*
 
-### 2026-12-11 — Replacement right HS skin: bottom side geometry check — front spar straightness
+### 2026-12-11 — Replacement right HS skin: bottom side geometry verified and match drilled
 
 **Section:** Horizontal Stabilizer — Replacement Right Skin (Service Bulletin SB30)  
-**Time Spent:** —  
+**Time Spent:** ~4 hours  
 **Builder:** Peter  
 
 **Overview**  
-With the HS assembly turned over to its bottom side following top-side match drilling on 2026-12-10, a theodolite check was performed on the front spar bottom flange before proceeding with bottom-side skin fitting and drilling.
+With the HS assembly turned over to its bottom side following top-side match drilling on 2026-12-10, the session began with two geometry checks before proceeding to drill and Cleco the bottom skin to the spar/rib skeleton.
 
 **Step 1 — Front Spar Bottom Flange Straightness Check**  
-Using a surveyor's theodolite (Dad's), both ends of the trailing edge of the forward spar bottom flange were set on the theodolite line. The maximum deflection along the full length of the flange was measured at **2 mm**.
+Using a surveyor's theodolite, both ends of the trailing edge of the forward spar bottom flange were set on the theodolite line. The maximum deflection along the full length of the flange was measured at **2 mm**.
 
-This result is consistent with the slight bow expected from the spar bending process. The Glastar manual (Section IV, p.20) notes that the spars may have slight bows and states: *"If the aft spar is kept straight, the forward spar will also be straight."* The aft spar was confirmed straight to within 1 mm on 2026-12-10. At 2 mm, the front spar flange is well within the range of normal manufacturing variation; the skin clamping and fitting process draws any residual bow out.
+This result is consistent with the slight bow expected from the spar bending process. The Glastar manual (Section IV, p.20) notes that the spars may have slight bows and states: *"If the aft spar is kept straight, the forward spar will also be straight."* The aft spar was confirmed straight to within 1 mm on 2026-12-10, and the skin clamping and fitting process draws any residual bow out.
 
-**Result: ✅ Within acceptable tolerance — proceed with bottom-side skin fitting and match drilling.**
+**Result: ✅ Within acceptable tolerance.**
 
 **Step 2 — Bottom Skin Twist Check (Figure 9 Procedure)**  
-With the assembly inverted and the bottom skin uppermost, the twist check described in the manual (Figure 9) was performed. A digital level was placed chordwise on the skin surface using small wooden blocks so it bridges the curved skin, with one block on the forward spar rivet line. The assembly was shimmed until the level read zero at the outboard end of the skin, then the level was moved to the inboard end (same block on the forward spar rivet line). The reading at the inboard end was **0.1°**.
-
-This matches the top-skin result from 2026-12-10 (also 0.1°) and is well within the implied tolerance of ~0.5° based on the manual's recommended tool accuracy.
+The twist check described in the manual (Figure 9) was performed with a digital level placed chordwise on the skin surface using small wooden blocks, one block on the forward spar rivet line. The assembly was shimmed until the level read zero at the outboard end, then moved to the inboard end (same block position). The inboard reading was **0.1°** — matching the top-skin result from 2026-12-10 and well within the implied ~0.5° tolerance.
 
 **Result: ✅ Twist-free — bottom skin geometry verified.**
 
+**Step 3 — Bottom Skin Match Drilled and Clecoed**  
+With geometry confirmed, the bottom skin was match drilled to the spars and ribs using the pre-punched pilot holes as guides and a #40 bit, working from the inboard end outward along each spar and rib line. A Cleco was placed in each hole immediately after drilling to maintain registration and hold the skin firmly in position. All holes along the bottom surface were completed and Clecoed by end of session.
+
+**Result: ✅ Bottom skin fully match drilled and Clecoed.**
+
 **Assistance Received:** None — all work performed by builder.
+
+**Video Log:** `Video Logs/2026/Dec 11/11th Dec 2026.mp4`
+
+**Photos:**
+
+![HS assembly on the bench — bottom skin in position with clamps](assets/photos/2026-12-11/bottom-skin-assembly-overview.jpg)  
+*Establishing shot of the HS assembly clamped on the bench, bottom skin fitted and held with orange clamps along the leading edge. The full span of the stabilizer is visible — a clean view of the workpiece before drilling begins.*
+
+![Active drilling — pneumatic drill on the bottom skin](assets/photos/2026-12-11/bottom-skin-active-drilling.jpg)  
+*Builder drilling through the bottom skin into the forward spar flange. The pneumatic drill and air hose are clearly visible. Orange clamps hold the skin in registration while holes are drilled and immediately Clecoed.*
+
+![Progress — Clecos filling in along the spar lines](assets/photos/2026-12-11/bottom-skin-clecos-progress.jpg)  
+*Mid-session view showing growing rows of silver Clecos across the skin surface. The systematic inboard-to-outboard drilling sequence is evident in how the Clecos are distributed.*
+
+![Bottom skin fully Clecoed — end of session](assets/photos/2026-12-11/bottom-skin-clecos-complete.jpg)  
+*End-of-session result: the entire bottom skin match drilled and Clecoed, with dense rows of Clecos along all spar and rib lines. The drill rests on the bench beside the completed assembly.*
 
 ---
 
