@@ -932,6 +932,13 @@ This result is consistent with the slight bow expected from the spar bending pro
 
 **Result: ✅ Within acceptable tolerance — proceed with bottom-side skin fitting and match drilling.**
 
+**Step 2 — Bottom Skin Twist Check (Figure 9 Procedure)**  
+With the assembly inverted and the bottom skin uppermost, the twist check described in the manual (Figure 9) was performed. A digital level was placed chordwise on the skin surface using small wooden blocks so it bridges the curved skin, with one block on the forward spar rivet line. The assembly was shimmed until the level read zero at the outboard end of the skin, then the level was moved to the inboard end (same block on the forward spar rivet line). The reading at the inboard end was **0.1°**.
+
+This matches the top-skin result from 2026-12-10 (also 0.1°) and is well within the implied tolerance of ~0.5° based on the manual's recommended tool accuracy.
+
+**Result: ✅ Twist-free — bottom skin geometry verified.**
+
 **Assistance Received:** None — all work performed by builder.
 
 ---
